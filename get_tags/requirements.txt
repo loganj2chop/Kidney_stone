@@ -1,0 +1,2 @@
+pandas
+pydicom==2.3.1
