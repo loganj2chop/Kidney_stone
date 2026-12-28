@@ -1,0 +1,5 @@
+dicom2nifti==2.6.2
+SimpleITK==2.6.0
+python-gdcm==3.2.6
+pydicom==3.0.2
+pandas>=2.0,<4
