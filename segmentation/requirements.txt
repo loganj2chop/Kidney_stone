@@ -1,0 +1,6 @@
+torch==2.7.1
+SimpleITK==2.6.0
+pandas>=2.0,<4
+numpy
+scipy
+ml_collections
